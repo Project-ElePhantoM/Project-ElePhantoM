@@ -19,8 +19,8 @@ Rather than modifying internal LLM parameters, this architecture controls system
 - **Official Website:** [https://elephantom.dev](https://elephantom.dev)
 - **Hugging Face Organization:** [https://huggingface.co/Project-ElePhantoM](https://huggingface.co/Project-ElePhantoM)
 - **Lead Architect (ORCID):** [Kenji Aoki (`0009-0006-2069-104X`)](https://orcid.org/0009-0006-2069-104X)
-- **Research & Institutional Inquiries (Pre-NDA):** <a href="https://elephantom.dev/partners/#nda-contact" target="_new" rel="noopener noreferrer">Partner & Research Inquiry Form ↗</a>
-- **General & Feedback Inquiries:** <a href="https://elephantom.dev/#contact-legal" target="_new" rel="noopener noreferrer">General Contact Form ↗</a>
+- **Research & Institutional Inquiries (Pre-NDA):** [Partner & Research Inquiry Form](https://elephantom.dev/partners/#nda-contact)
+- **General & Feedback Inquiries:** [General Contact Form](https://elephantom.dev/#contact-legal)
 
 ## Whitepapers & Core Covenant
 
